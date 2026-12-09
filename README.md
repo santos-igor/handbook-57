@@ -2,7 +2,7 @@
 
 The Acme team handbook.
 
-## Installation
+## Instalation
 
     npm ci
     npm run build
